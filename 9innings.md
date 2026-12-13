@@ -54,7 +54,7 @@ LF :
 
 5PH :
 
-# 2 . PRINCESTELLA / Tempa Bay Rays 
+# 2 . PRINCESSESTELLA / Tempa Bay Rays 
 
 1SP : C.Sale / 미에기 333
 
