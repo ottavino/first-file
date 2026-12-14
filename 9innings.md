@@ -2,27 +2,27 @@
 
 # 1 . 허상 / Boston Red Sox
 
-1SP : C.Sale'18 / 슬기에 333 / [강화]뱃브 / 슬스 III / 돌파 7
+1 SP : C.Sale'18 / 슬기에 333 / [강화]뱃브 / 슬스 III / 돌파 7
 
-2SP : P.Martinez'00 / 미기피 333 / [강화]뱃브 / 미퍼 III / 돌파 8
+2 SP : P.Martinez'00 / 미기피 333 / [강화]뱃브 / 미퍼 III / 돌파 8
 
-3SP : G.Crochet'25 / 카피압 333 / [강화]지저분 / 카멜 II / 돌파 7 
+3 SP : G.Crochet'25 / 카피압 333 / [강화]지저분 / 카멜 II / 돌파 7 
 
-4SP : R.Porcello'16 / 통피기 333 / [강화]위압 / 투통 II(2깎) / 돌파 4
+4 SP : R.Porcello'16 / 통피기 333 / [강화]위압 / 투통 II(2깎) / 돌파 4
 
-5SP : D.McLain'68(LE) / 컨결압 333 / [강화]위압 / 컨마 II /
+5 SP : D.McLain'68(LE) / 컨결압 333 / [강화]위압 / 컨마 II /
 
-1RP : J.Schreiber'22 / 불기끝 332 / [강화]위압 / 불데 II / 돌파 1
+1 RP : J.Schreiber'22 / 불기끝 332 / [강화]위압 / 불데 II / 돌파 1
 
-2RP : A.Chapman'25 / 슬끝압 333 / [강화]위압 / 슬스 II / 돌파 1
+2 RP : A.Chapman'25 / 슬끝압 333 / [강화]위압 / 슬스 II / 돌파 1
 
-3RP : C.Kimbrel'17 / 카끝결 333 / [강화]위압 / 돌파 1
+3 RP : C.Kimbrel'17 / 카끝결 333 / [강화]위압 / 돌파 1
 
-4RP : D.Eckersley(SU) / 파끝압 332 / [강화]위압 / 파볼 II / 돌파 2
+4 RP : D.Eckersley(SU) / 파끝압 332 / [강화]위압 / 파볼 II / 돌파 2
 
-5RP : B.Workman'19 / 컨투압 332 / [강화]위압 / 컨마 II 
+5 RP : B.Workman'19 / 컨투압 332 / [강화]위압 / 컨마 II 
 
-6RP : R.Fingers'81(LE) / 케수언 433 / [강화]발사각 / 투케 III / 돌파 1
+6 RP : R.Fingers'81(LE) / 케수언 433 / [강화]발사각 / 투케 III / 돌파 1
 
 CP : J.Tazawa'14 / 컨수압 333 / [강화]코너웍 / 컨마 II / 돌파 4
 
@@ -44,15 +44,15 @@ CF : M.Betts'18 / 배예배 333 / [강화]라드 / 배드볼 II / 돌파 4
 
 RF : J.D.Martinez'18 / 컨카슬 333 / [강화]수위 / 컨마 III / 돌파 4
 
-1PH : 
+1 PH : 
 
-2PH :
+2 PH :
 
-3PH : 
+3 PH : 
 
-4PH : 
+4 PH : 
 
-5PH :
+5 PH :
 
 # 2 . PRINCESSESTELLA / Tempa Bay Rays 
 
