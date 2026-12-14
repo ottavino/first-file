@@ -22,27 +22,27 @@
 
 5RP : B.Workman'19 / 컨투압 332 / [강화]위압 / 컨마 II 
 
-6RP : R.
+6RP : R.Fingers'(LE) / 
 
-CP : 
+CP : J.Tazawa'14 / 
 
-DH :
+DH : 
 
-C :
+C : C.Vázquez
 
 1B : 
 
 2B : 
 
-3B : 
+3B : K.Youkilis
 
-SS : 
+SS : R.Petrocelli
 
-LF : 
+LF : M.Mantle(SP)
 
-CF : 
+CF : M.Betts'18 / 
 
-LF : 
+RF :J.D.Martinez'18 / 
 
 1PH : 
 
