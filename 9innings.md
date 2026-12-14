@@ -18,31 +18,31 @@
 
 3RP : C.Kimbrel'17 / 카끝결 333 / [강화]위압 / 돌파 1
 
-4RP : D.Eckersley(SP) / 파끝압 332 / [강화]위압 / 파볼 II / 돌파 2
+4RP : D.Eckersley(SU) / 파끝압 332 / [강화]위압 / 파볼 II / 돌파 2
 
 5RP : B.Workman'19 / 컨투압 332 / [강화]위압 / 컨마 II 
 
-6RP : R.Fingers'(LE) / 
+6RP : R.Fingers'81(LE) / 케수언 433 / [강화]발사각 / 투케 III / 돌파 1
 
-CP : J.Tazawa'14 / 
+CP : J.Tazawa'14 / 컨수압 333 / [강화]코너웍 / 컨마 II / 돌파 4
 
-DH : 
+DH : R.Kiner'49(LE) / 개예카 333 / [강화]홈타 / 개척 III / 돌파 8
 
-C : C.Vázquez
+C : C.Vázquez'19 / 탓빔카 331 / [강화]철수 / 타스 III / 
 
-1B : 
+1B : J.Foxx'38 / 탓예카 333 / [강화]수위 / 타스 III 
 
-2B : 
+2B : S.Fletcher'93 / 찬툴카 333 / [강화]라드 / 찬메 II 
 
-3B : K.Youkilis
+3B : K.Youkilis'08 / 컨카슬 333 / [강화]라드 / 컨마 III
 
-SS : R.Petrocelli
+SS : R.Petrocelli'69 / 배동빔 332 / [강화]철수 / 배드볼 II
 
-LF : M.Mantle(SP)
+LF : M.Mantle(SU) / 찬카예 333 / [강화]라드 / 찬메 II / 돌파 4
 
-CF : M.Betts'18 / 
+CF : M.Betts'18 / 배예배 333 / [강화]라드 / 배드볼 II / 돌파 4
 
-RF :J.D.Martinez'18 / 
+RF : J.D.Martinez'18 / 컨카슬 333 / [강화]수위 / 컨마 III / 돌파 4
 
 1PH : 
 
@@ -56,9 +56,9 @@ RF :J.D.Martinez'18 /
 
 # 2 . PRINCESSESTELLA / Tempa Bay Rays 
 
-1SP : C.Sale / 미에기 333
+1SP :
 
-2SP : P.Martinez / 슬에압 333 
+2SP : 
 
 3SP : 
 
