@@ -54,7 +54,61 @@ RF : J.D.Martinez'18 / 컨카슬 333 / [강화]수위 / 컨마 III / 돌파 4
 
 5 PH :
 
-# 2 . PRINCESSESTELLA / Tempa Bay Rays 
+# 2 . 애틀Braves / Atlanta Braves
+
+1SP : J.Smoltz(LE)
+
+2SP : K.Millwood'99
+
+3SP : C.Sale'24
+
+4SP : T.Glavine'91
+
+5SP : G.Maddux'95
+
+1RP : B.Sutter'79 (LE)
+
+2RP : G.McMichael'93
+
+3RP : D.Lee'24
+
+4RP : S.Bedrosian'82 (Nomal)
+
+5RP : C.Kimbrel'14 
+
+6RP : K.Farnsworth'05
+
+CP : J.Jiménez'24
+
+DH : F.Thomas'94 (LE)
+
+C : T.d'Arnaud'22
+
+1B : L.Gehrig(Su)
+
+2B : O.Albies'19
+
+3B : C.Jones'99 (LE)
+
+SS : D.Swanson'22
+
+LF : R.Kiner (Su)
+
+CF : R.Acuña Jr.'23
+
+RF : J.DiMaggio (Su)
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
 
 1SP :
 
@@ -96,7 +150,439 @@ LF :
 
 CF : 
 
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
 LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
+
+1PH : 
+
+2PH :
+
+3PH : 
+
+4PH : 
+
+5PH :
+
+# N . Name / Team
+
+1SP :
+
+2SP : 
+
+3SP : 
+
+4SP : 
+
+5SP : 
+
+1RP :
+
+2RP :
+
+3RP : 
+
+4RP :
+
+5RP : 
+
+6RP : 
+
+CP : 
+
+DH :
+
+C :
+
+1B : 
+
+2B : 
+
+3B : 
+
+SS : 
+
+LF : 
+
+CF : 
+
+RF : 
 
 1PH : 
 
