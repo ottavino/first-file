@@ -216,49 +216,49 @@ RF : J.Bautista'11
 
 5PH :
 
-# N . Name / Team
+# 5 . 필뜰 / Philadelphia Phillies
 
-1SP :
+1SP : R.Halladay'10
 
-2SP : 
+2SP : A.Nola'18
 
-3SP : 
+3SP : R.Wolf'02
 
-4SP : 
+4SP : P.Alexander'15
 
-5SP : 
+5SP : C.Sanchez'24
 
-1RP :
+1RP : R.Gossage'78 (LE)
 
-2RP :
+2RP : J.Duran'25
 
-3RP : 
+3RP : S.Bedrosian'87
 
-4RP :
+4RP : B.Wagner'05 (Prime)
 
-5RP : 
+5RP : R.Suárez'21 (Prime)
 
-6RP : 
+6RP : C.Kimbrel'23 (Nomal)
 
-CP : 
+CP : J.Hoffman'23
 
-DH :
+DH : R.Hoskins'22
 
-C :
+C : J.T. Realmuto'20
 
-1B : 
+1B : J.Thome'04
 
-2B : 
+2B : B.Stott'23 
 
-3B : 
+3B : C.Santana'18
 
-SS : 
+SS : L.Bowa'78
 
-LF : 
+LF : D.Allen'66
 
-CF : 
+CF : B.Harper'20
 
-RF : 
+RF : P.Burrell'02
 
 1PH : 
 
