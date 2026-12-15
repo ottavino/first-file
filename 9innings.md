@@ -92,11 +92,11 @@ C : T.d'Arnaud'22
 
 SS : D.Swanson'22
 
-LF : R.Kiner (Su)
+LF : R.Kiner (SU)
 
 CF : R.Acuña Jr.'23
 
-RF : J.DiMaggio (Su)
+RF : J.DiMaggio (SU)
 
 1PH : 
 
@@ -108,49 +108,49 @@ RF : J.DiMaggio (Su)
 
 5PH :
 
-# N . Name / Team
+# 3 . PRICELESSES / Tempa Bay Rays
 
-1SP :
+1SP : S.McClanahan'22
 
-2SP : 
+2SP : T.Glasnow'20
 
-3SP : 
+3SP : D.Price'10
 
-4SP : 
+4SP : C.Morton'19
 
-5SP : 
+5SP : C.Archer'17
 
-1RP :
+1RP : J.Adam'22
 
-2RP :
+2RP : N.Anderson'20
 
-3RP : 
+3RP : E.Pagán'19
 
-4RP :
+4RP : B.Boxberger'15
 
-5RP : 
+5RP : A.Kittredge'21
 
-6RP : 
+6RP : R.Yarbrough'18
 
-CP : 
+CP : R.Stephenson'23
 
-DH :
+DH : L.Gehrig'36 (LE)
 
-C :
+C : T.d'Arnaud'19
 
-1B : 
+1B : N.Cruz'21
 
-2B : 
+2B : B.Lowe'20
 
-3B : 
+3B : A.Beltré (SU)
 
-SS : 
+SS : D.Jeter (SU)
 
-LF : 
+LF : K.Puckett (SU)
 
-CF : 
+CF : T.Gwynn (SU)
 
-RF : 
+RF : A.Huff'03
 
 1PH : 
 
