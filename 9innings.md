@@ -18,15 +18,15 @@
 
 3 RP : C.Kimbrel'17 / 카끝결 333 / [강화]위압 / 돌파 1
 
-4 RP : D.Eckersley(SU) / 파끝압 332 / [강화]위압 / 파볼 II / 돌파 2
+4 RP : D.Eckersley (SU) / 파끝압 332 / [강화]위압 / 파볼 II / 돌파 2
 
 5 RP : B.Workman'19 / 컨투압 332 / [강화]위압 / 컨마 II 
 
-6 RP : R.Fingers'81(LE) / 케수언 433 / [강화]발사각 / 투케 III / 돌파 1
+6 RP : R.Fingers'81 (LE) / 케수언 433 / [강화]발사각 / 투케 III / 돌파 1
 
 CP : J.Tazawa'14 / 컨수압 333 / [강화]코너웍 / 컨마 II / 돌파 4
 
-DH : R.Kiner'49(LE) / 개예카 333 / [강화]홈타 / 개척 III / 돌파 8
+DH : R.Kiner'49 (LE) / 개예카 333 / [강화]홈타 / 개척 III / 돌파 8
 
 C : C.Vázquez'19 / 탓빔카 331 / [강화]철수 / 타스 III / 
 
@@ -38,7 +38,7 @@ C : C.Vázquez'19 / 탓빔카 331 / [강화]철수 / 타스 III /
 
 SS : R.Petrocelli'69 / 배동빔 332 / [강화]철수 / 배드볼 II
 
-LF : M.Mantle(SU) / 찬카예 333 / [강화]라드 / 찬메 II / 돌파 4
+LF : M.Mantle (SU) / 찬카예 333 / [강화]라드 / 찬메 II / 돌파 4
 
 CF : M.Betts'18 / 배예배 333 / [강화]라드 / 배드볼 II / 돌파 4
 
@@ -162,49 +162,49 @@ RF : A.Huff'03
 
 5PH :
 
-# N . Name / Team
+# 4 . 햇뜰 / Toronto Blue Jays
 
-1SP :
+1SP : R.Clemens'97
 
-2SP : 
+2SP : D.Price'15
 
-3SP : 
+3SP : R.Halladay'03
 
-4SP : 
+4SP : Hyun Jin Ryu'20
 
-5SP : 
+5SP : G.Maddux (SU)
 
-1RP :
+1RP : J.Hicks'23
 
-2RP :
+2RP : J.Romano'21
 
-3RP : 
+3RP : C.Janssen'12
 
-4RP :
+4RP : D.Leone'17
 
-5RP : 
+5RP : A.Loup'13
 
-6RP : 
+6RP : C.Green'24
 
-CP : 
+CP : R.Fingers'81 (LE)
 
-DH :
+DH : C.Delgado'00
 
-C :
+C : E.Whitt'87
 
-1B : 
+1B : V.Guerrero Jr.'20
 
-2B : 
+2B : C.Biggio'19
 
-3B : 
+3B : J.Donaldson'15
 
-SS : 
+SS : C.Ripken Jr. (SU)
 
-LF : 
+LF : T.Gwynn (SU)
 
-CF : 
+CF : S.Green'99
 
-RF : 
+RF : J.Bautista'11
 
 1PH : 
 
