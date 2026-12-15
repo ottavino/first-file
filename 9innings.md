@@ -270,49 +270,49 @@ RF : P.Burrell'02
 
 5PH :
 
-# N . Name / Team
+# 6 . 혜뜰 / Cleveland Guardians
 
-1SP :
+1SP : B.Ruth (SU)
 
-2SP : 
+2SP : B.Feller'46 (LE)
 
-3SP : 
+3SP : D.Sutton'72 (LE)
 
-4SP : 
+4SP : L.Tiant'68
 
-5SP : 
+5SP : A.Civale'21
 
-1RP :
+1RP : A.Miller'17
 
-2RP :
+2RP : E.Clase'24
 
-3RP : 
+3RP : C.Allen'16
 
-4RP :
+4RP : C.Carrasco'14
 
-5RP : 
+5RP : T.Stephan'22
 
-6RP : 
+6RP : T.Clippard'19 (Nomal)
 
-CP : 
+CP : J.Mesa'95
 
-DH :
+DH : E.Martínez'95 (LE)
 
-C :
+C : R.Pérez'19 (Nomal)
 
-1B : 
+1B : J.Thome'02
 
-2B : 
+2B : J.Kipnis'18
 
-3B : 
+3B : J.Ramírez'20
 
-SS : 
+SS : F.Lindor
 
-LF : 
+LF : D.Justice'97
 
-CF : 
+CF : T.Speaker'23
 
-RF : 
+RF : A.Dawson'83 (LE)
 
 1PH : 
 
@@ -324,49 +324,49 @@ RF :
 
 5PH :
 
-# N . Name / Team
+# 7 . 하뜰 / New York Yankees
 
-1SP :
+1SP : G.Cole'21
 
-2SP : 
+2SP : R.Guidry'78
 
-3SP : 
+3SP : L.Severino'17
 
-4SP : 
+4SP : G.Perry'69 (LE)
 
-5SP : 
+5SP : M.Fried'25 
 
-1RP :
+1RP : A.Champman'19
 
-2RP :
+2RP : R.May'80
 
-3RP : 
+3RP : R.Gossage'78
 
-4RP :
+4RP : M.King'23
 
-5RP : 
+5RP : L.Weaver'24
 
-6RP : 
+6RP : J.Loáisiga'21
 
-CP : 
+CP : M.Rivera'08
 
-DH :
+DH : G.Nettles'77
 
-C :
+C : M.Stanley'93
 
-1B : 
+1B : L.Gehrig'36
 
-2B : 
+2B : W.Randolph'80
 
-3B : 
+3B : DJ LeMahieu'19
 
-SS : 
+SS : A.Volpe'24
 
-LF : 
+LF : G.Stanton'21
 
-CF : 
+CF : J.DiMaggio'39
 
-RF : 
+RF : A.Judge'24
 
 1PH : 
 
